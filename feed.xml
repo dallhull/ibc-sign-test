@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>IBC Entrance Sign Test</title>
+    <link>https://example.com/</link>
+    <description>Temporary public-facing test messages for the IBC entrance sign.</description>
+    <item>
+      <title>BUCKLE UP!</title>
+      <description></description>
+      <guid isPermaLink="false">ibc-test-001</guid>
+    </item>
+    <item>
+      <title>HAPPY HOLIDAYS!</title>
+      <description></description>
+      <guid isPermaLink="false">ibc-test-002</guid>
+    </item>
+    <item>
+      <title>SAVING MORE LIVES</title>
+      <description></description>
+      <guid isPermaLink="false">ibc-test-003</guid>
+    </item>
+  </channel>
+</rss>
